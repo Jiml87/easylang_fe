@@ -13,6 +13,7 @@
     "format": "biome format --write .",
     "format:check": "biome ci .",
     "typecheck": "tsc --noEmit",
+    "agents:generate": "node --experimental-strip-types --experimental-transform-types ai/scripts/generate-agents.mts",
     "prepare": "husky"
   },
   "lint-staged": {
