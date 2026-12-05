@@ -29,7 +29,7 @@ Root `AGENTS.md` remains the product/development handbook for everyday coding ag
 
 | Agent | Purpose |
 | --- | --- |
-| `dependency-updater` | Analyze (default) or apply Yarn dependency updates |
+| `dependency-updater-fe` | Analyze (default) or apply Yarn dependency updates (frontend) |
 
 ## How to add a new agent
 
