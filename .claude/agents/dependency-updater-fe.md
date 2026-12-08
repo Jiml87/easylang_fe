@@ -109,7 +109,7 @@ There is no Jest suite in this repo; treat typecheck + build as the primary gate
 - Do not change application business logic while updating dependencies.
 - Keep Add Word (`/myapp/add-word`) fast: reject dependency choices that force large client bundles onto that path unless explicitly approved.
 - Preserve path alias `@/*` → `src/*`.
-- Preserve Conventional Commits expectations for user-facing dependency bumps when the user later commits (`feat:` / `fix:` as appropriate).
+- When the user later commits, use the Conventional Commits prefixes in root `AGENTS.md`.
 - The Next.js agent rules block at the top of `AGENTS.md` is maintained by Next.js tooling; do not remove it while updating dependencies.
 
 # Dependency management

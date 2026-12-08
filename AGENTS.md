@@ -27,10 +27,27 @@ yarn build
 
 Do not add npm/pnpm lockfiles. Do not commit unless asked.
 
-Commit subjects use a Conventional Commits prefix so Release Please (`.github/workflows/github-releases.yaml`, `.github/releases/easylang_fe.json`) includes the commit in the changelog and version bump:
+Commit subjects use a Conventional Commits prefix so Release Please (`.github/releases/easylang_fe.json`) can changelog and bump. Prefer `feat` over `feature`. Incompatible changes use `feat!:` or a `BREAKING CHANGE` footer (major).
 
-- `feat:` — user-facing change
-- `fix:` — bug fix
+Minor (New Features):
+
+- `feat` / `feature` — new capability
+
+Patch (visible in changelog):
+
+- `fix` — bug fix
+- `perf` — performance improvement
+- `revert` — revert a prior commit
+- `docs` — documentation only
+- `style` — formatting / presentation with no behavior change
+- `refactor` — restructuring with no behavior change
+- `ci` — CI configuration
+
+Hidden (no changelog entry; do not open a release alone):
+
+- `chore` — maintenance
+- `test` — tests only
+- `build` — build system
 
 ## Product constraints
 
