@@ -1,0 +1,12 @@
+name: spec-workflow
+description: "Spec-driven development for this Next.js PWA. Use when the user invokes spec-workflow to write spec, plan, and tasks before coding."
+alwaysApply: false
+sources:
+  - rule.md
+environments:
+  cursor:
+    enabled: true
+  claude:
+    enabled: true
+  codex:
+    enabled: true

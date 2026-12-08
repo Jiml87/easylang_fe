@@ -12,6 +12,10 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 Spaced-repetition frontend: users add a word/phrase and review it on days 1, 3, 7, and 30. Product site: https://mywords.pro. Package manager is Yarn. Node >= 22.
 
+## AI agents
+
+Canonical specialized agents and shared AI instructions live in `ai/`. Native Cursor, Claude Code, and Codex agent files are generated — edit `ai/`, then run `yarn agents:generate`. See `ai/README.md`.
+
 ## Commands
 
 ```bash
@@ -22,6 +26,28 @@ yarn build
 ```
 
 Do not add npm/pnpm lockfiles. Do not commit unless asked.
+
+Commit subjects use a Conventional Commits prefix so Release Please (`.github/releases/easylang_fe.json`) can changelog and bump. Prefer `feat` over `feature`. Incompatible changes use `feat!:` or a `BREAKING CHANGE` footer (major).
+
+Minor (New Features):
+
+- `feat` / `feature` — new capability
+
+Patch (visible in changelog):
+
+- `fix` — bug fix
+- `perf` — performance improvement
+- `revert` — revert a prior commit
+- `docs` — documentation only
+- `style` — formatting / presentation with no behavior change
+- `refactor` — restructuring with no behavior change
+- `ci` — CI configuration
+
+Hidden (no changelog entry; do not open a release alone):
+
+- `chore` — maintenance
+- `test` — tests only
+- `build` — build system
 
 ## Product constraints
 
