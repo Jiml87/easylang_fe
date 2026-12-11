@@ -47,4 +47,4 @@ npx @modelcontextprotocol/inspector@latest
 
 ```
 
-Hello World
+Hello Slavik
