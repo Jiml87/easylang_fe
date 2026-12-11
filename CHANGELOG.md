@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.5.1](https://github.com/Jiml87/easylang_fe/compare/mywords_ui-v1.5.0...mywords_ui-v1.5.1) (2026-12-11)
+
+
+### Documentation
+
+* add Hello World to README ([d77e312](https://github.com/Jiml87/easylang_fe/commit/d77e312b8905554c6b740e484ae0989c16077838))
+* add Hello World to README ([5f09e10](https://github.com/Jiml87/easylang_fe/commit/5f09e100167d895c1777b8541cb71abb9b700bf7))
+* change README greeting to Hello Slavik ([747ae7a](https://github.com/Jiml87/easylang_fe/commit/747ae7a418d9ca6f76582cc47d63d6aebe3a3569))
+
 ## [1.5.0](https://github.com/Jiml87/easylang_fe/compare/mywords_ui-v1.4.0...mywords_ui-v1.5.0) (2026-11-19)
 
 
