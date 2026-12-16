@@ -2,6 +2,7 @@
 const API_URL = process.env.API_HOST;
 
 const nextConfig = {
+  agentRules: false,
   allowedDevOrigins: ['dev.mywords.pro'],
   env: {
     APP_VERSION: process.env.APP_VERSION,

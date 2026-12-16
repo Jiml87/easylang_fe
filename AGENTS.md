@@ -1,13 +1,3 @@
-<!-- BEGIN:nextjs-agent-rules -->
-
-# This is NOT the Next.js you know
-
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
-
-This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
-
-<!-- END:nextjs-agent-rules -->
-
 # frontend application easylang_fe (MyWords)
 
 Spaced-repetition frontend: users add a word/phrase and review it on days 1, 3, 7, and 30. Product site: https://mywords.pro. Package manager is Yarn. Node >= 22.
@@ -72,6 +62,7 @@ Hidden (no changelog entry; do not open a release alone):
 - Forms: `react-final-form` plus existing fields in `src/components/Form*`.
 - Mutations: RTK `createAsyncThunk` + axios, then toast via `addSuccessMessage` / `addErrorMessage` from `messagesBarSlice`. List reads for dictionary tabs: RTK Query in `src/api/queries/wordQueries.ts`.
 - Client pages that need hooks/state: `'use client'`. Server actions stay in `src/app/actions.ts`.
+- When the change uses the App Router, a Server Component, a route handler, or `src/proxy.ts`, read the matching guide under `node_modules/next/dist/docs/` before writing code. Otherwise leave those docs unread.
 
 ## Code style
 
