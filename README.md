@@ -49,3 +49,4 @@ npx @modelcontextprotocol/inspector@latest
 
 Hello Slavik
 Hello AШ
+Hello Yuliia
