@@ -1,4 +1,4 @@
-import { FC } from 'react';
+import type { FC } from 'react';
 import { twMerge } from 'tailwind-merge';
 
 import { useAppSelector, useAppDispatch } from '@/store/hooks';
@@ -23,9 +23,9 @@ export const LogOutButton: FC<LogOutButtonProps> = ({
   };
 
   return (
-    <div
+    <button
       {...props}
-      role="button"
+      type="button"
       className={twMerge('menu-button danger', classNames)}
       onClick={handleLogOut}
     >
@@ -36,6 +36,6 @@ export const LogOutButton: FC<LogOutButtonProps> = ({
       {isLoading && (
         <ProgressSpinner style={{ width: '16px', height: '16px' }} />
       )}
-    </div>
+    </button>
   );
 };

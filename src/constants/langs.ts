@@ -1,4 +1,4 @@
-import { AvailableLangs } from '@/types/langs';
+import type { AvailableLangs } from '@/types/langs';
 
 export const AVAILABLE_LANGS_LIST: AvailableLangs[] = [
   'en-US',

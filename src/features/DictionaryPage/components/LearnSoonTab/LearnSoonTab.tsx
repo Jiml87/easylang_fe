@@ -4,7 +4,7 @@ import { ProgressSpinner } from 'primereact/progressspinner';
 import { useGetLearningSoonWordsQuery } from '@/api/queries/wordQueries';
 import { selectCurrentTargetLanguage } from '@/features/InitProfilePage/userProfileSlice';
 import { useAppSelector } from '@/store/hooks';
-import { Word } from '@/types/word';
+import type { Word } from '@/types/word';
 import { WordDetailsPopup } from '@/features/DictionaryPage/components/WordDetailsPopup/WordDetailsPopup';
 import { WordItem } from '../WordItem/WordItem';
 
@@ -13,13 +13,13 @@ export const LearnSoonTab = () => {
   const targetLang = useAppSelector(selectCurrentTargetLanguage);
   const response = useGetLearningSoonWordsQuery(
     { page: 0, targetLang },
-    { skip: !Boolean(targetLang) },
+    { skip: !targetLang },
   );
   const { data, isLoading } = response;
 
   const onHidePopup = useCallback(() => {
     setWordDetails(undefined);
-  }, [setWordDetails]);
+  }, []);
 
   return (
     <Fragment>

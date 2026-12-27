@@ -1,9 +1,9 @@
 import { createSlice, createAsyncThunk } from '@reduxjs/toolkit';
 
 import axios from '@/api/axiosInstance';
-import { RootState } from '@/store/store';
+import type { RootState } from '@/store/store';
 import { catchErrorInAsyncAction } from '@/store/storeUtils';
-import { AppDispatch } from '@/store/store';
+import type { AppDispatch } from '@/store/store';
 import { userProfileInfo } from '@/features/InitProfilePage/userProfileSlice';
 
 export const googleLoginRequest = createAsyncThunk(

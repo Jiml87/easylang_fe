@@ -1,4 +1,4 @@
-import { LearningWordForToday } from '@/types/word';
+import type { LearningWordForToday } from '@/types/word';
 import { hideTargetText } from '@/utils/hideTargetText';
 
 export const generateAdditionalData = (

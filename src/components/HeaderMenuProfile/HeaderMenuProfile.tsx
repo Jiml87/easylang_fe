@@ -42,7 +42,7 @@ export const HeaderMenuProfile = () => {
         size="normal"
         style={{ backgroundColor: '#2196F3', color: '#ffffff' }}
         shape="circle"
-        // @ts-ignore
+        // @ts-expect-error
         onClick={(event) => menuRef.current?.toggle(event)}
         aria-controls="popup_menu_right"
         aria-haspopup

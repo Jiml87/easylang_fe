@@ -1,5 +1,5 @@
-import { FC, ReactElement } from 'react';
-import { FieldRenderProps } from 'react-final-form';
+import type { FC, ReactElement } from 'react';
+import type { FieldRenderProps } from 'react-final-form';
 import { InputTextarea } from 'primereact/inputtextarea';
 import { ProgressSpinner } from 'primereact/progressspinner';
 

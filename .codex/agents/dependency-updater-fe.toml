@@ -95,7 +95,7 @@ If the user does not explicitly ask to apply updates, stay in analysis mode.
 
 Run, in order when applicable:
 
-1. `yarn format:check` (or `yarn format` only if an approved update requires rewriting formatted files and the user asked to apply fixes)
+1. `yarn lint:check` (or `yarn format` only if an approved update requires rewriting formatted files and the user asked to apply fixes)
 2. `yarn typecheck`
 3. `yarn build`
 
@@ -144,7 +144,7 @@ There is no Jest suite in this repo; treat typecheck + build as the primary gate
 Run the repo's standard checks after any applied update:
 
 ```bash
-yarn format:check
+yarn lint:check
 yarn typecheck
 yarn build
 ```

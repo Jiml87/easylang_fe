@@ -132,13 +132,13 @@ export const LoginPage = () => {
               Sign In
             </h1>
             <div>
-              <div
-                role="button"
+              <button
+                type="button"
                 onClick={handleGoogleLogin}
                 className="socialBtn googleBtn mt-5 flex w-full justify-center p-2 align-middle"
               >
                 Google
-              </div>
+              </button>
               {/* <a
                 href="/api/v1/auth/facebook/login"
                 className="socialBtn facebookBtn mt-4 flex w-full justify-center p-2 align-middle"

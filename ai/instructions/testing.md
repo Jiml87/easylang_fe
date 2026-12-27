@@ -5,7 +5,7 @@
 Run the repo's standard checks after any applied update:
 
 ```bash
-yarn format:check
+yarn lint:check
 yarn typecheck
 yarn build
 ```

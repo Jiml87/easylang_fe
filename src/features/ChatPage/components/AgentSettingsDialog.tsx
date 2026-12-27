@@ -136,7 +136,10 @@ const MemoryTab = ({ visible }: { visible: boolean }) => {
 
   return (
     <div className="flex flex-col gap-3">
-      <label className="flex items-center justify-between gap-3 rounded-xl border border-slate-200 px-3 py-2.5">
+      <label
+        htmlFor="agent-memory-enabled"
+        className="flex items-center justify-between gap-3 rounded-xl border border-slate-200 px-3 py-2.5"
+      >
         <span className="flex flex-col">
           <span className="text-sm font-medium text-slate-800">Use memory</span>
           <span className="text-xs text-slate-500">
@@ -144,6 +147,7 @@ const MemoryTab = ({ visible }: { visible: boolean }) => {
           </span>
         </span>
         <InputSwitch
+          inputId="agent-memory-enabled"
           className="shrink-0"
           checked={memoryEnabled}
           disabled={isToggling}

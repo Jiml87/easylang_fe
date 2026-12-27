@@ -5,10 +5,10 @@ import {
 } from '@reduxjs/toolkit';
 
 import axios from '@/api/axiosInstance';
-import { ApiRequestStatusV2 } from '@/types/general';
-import { RootState, AppDispatch } from '@/store/store';
+import type { ApiRequestStatusV2 } from '@/types/general';
+import type { RootState, AppDispatch } from '@/store/store';
 import { catchErrorInAsyncAction } from '@/store/storeUtils';
-import { WordLearningDay } from '@/types/word';
+import type { WordLearningDay } from '@/types/word';
 import {
   removeTodayWordById,
   increaseNumberLearningWordsSoon,

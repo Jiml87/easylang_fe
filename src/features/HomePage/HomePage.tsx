@@ -63,6 +63,7 @@ const HomePage = () => {
                 className="underline underline-offset-2"
                 href="https://www.linkedin.com/in/viacheslav-semenenko/"
                 target="_blank"
+                rel="noopener noreferrer"
               >
                 Slavik Semenenko
               </a>
@@ -71,6 +72,7 @@ const HomePage = () => {
               <a
                 href="https://lovepik.com/images/png-window.html"
                 target="_blank"
+                rel="noopener noreferrer"
               >
                 Images from Lovepik.com
               </a>

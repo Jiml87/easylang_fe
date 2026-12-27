@@ -1,5 +1,5 @@
 'use client';
-import { Fragment, ReactNode } from 'react';
+import { Fragment, type ReactNode } from 'react';
 import { CookiesConfirmation } from '@/features/CookiesConfirmation/CookiesConfirmation';
 import MessagesBar from '@/features/MessagesBar/MessagesBar';
 

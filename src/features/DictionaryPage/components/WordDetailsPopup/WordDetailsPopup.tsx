@@ -1,12 +1,12 @@
-import { FC, Fragment } from 'react';
+import { type FC, Fragment } from 'react';
 import { Dialog } from 'primereact/dialog';
 import { Button } from 'primereact/button';
 import { selectCurrentTargetLanguage } from '@/features/InitProfilePage/userProfileSlice';
 import { useAppSelector } from '@/store/hooks';
 
-import { Word } from '@/types/word';
+import type { Word } from '@/types/word';
 import { LANG_BY_CODE } from '@/constants/langs';
-import { AvailableLangs } from '@/types/langs';
+import type { AvailableLangs } from '@/types/langs';
 
 interface WordDetailsPopupProps {
   visible: boolean;
@@ -67,7 +67,7 @@ export const WordDetailsPopup: FC<WordDetailsPopupProps> = ({
             <h3>Examples of use:</h3>
             <ul>
               {data.targetWord.practice.examples.map((sentence, index) => (
-                <li key={index} className="py-1 text-sm text-zinc-700">
+                <li key={sentence.text} className="py-1 text-sm text-zinc-700">
                   {index + 1}. {sentence.text}
                 </li>
               ))}
@@ -92,7 +92,7 @@ export const WordDetailsPopup: FC<WordDetailsPopupProps> = ({
             </h3>
             <ul>
               {data.targetWord.practice.synonyms.map((item, index) => (
-                <li key={index} className="pb-2 text-sm text-zinc-700">
+                <li key={item.text} className="pb-2 text-sm text-zinc-700">
                   {index + 1}. {item.text}
                 </li>
               ))}

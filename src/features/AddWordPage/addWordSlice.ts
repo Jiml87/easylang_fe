@@ -1,11 +1,11 @@
 import { createSlice, createAsyncThunk } from '@reduxjs/toolkit';
 
 import axios from '@/api/axiosInstance';
-import { ApiRequestStatus } from '@/types/general';
-import { RootState } from '@/store/store';
+import type { ApiRequestStatus } from '@/types/general';
+import type { RootState } from '@/store/store';
 import { addSuccessMessage } from '@/features/MessagesBar/messagesBarSlice';
 import { catchErrorInAsyncAction } from '@/store/storeUtils';
-import { AppDispatch } from '@/store/store';
+import type { AppDispatch } from '@/store/store';
 import {
   selectNativeLanguage,
   selectCurrentTargetLanguage,

@@ -1,4 +1,4 @@
-import { FC, useState, useMemo } from 'react';
+import { type FC, useState, useMemo } from 'react';
 import { Button } from 'primereact/button';
 
 import { selectLearningWordsForToday } from '@/features/DictionaryPage/dictionarySlice';

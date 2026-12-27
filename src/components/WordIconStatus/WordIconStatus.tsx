@@ -1,8 +1,8 @@
-import { FC } from 'react';
+import type { FC } from 'react';
 import { twMerge } from 'tailwind-merge';
 // import { Tooltip } from 'primereact/tooltip';
 
-import { WordLearningDay } from '@/types/word';
+import type { WordLearningDay } from '@/types/word';
 import './WordIconStatus.css';
 
 interface WordIconStatusProps {

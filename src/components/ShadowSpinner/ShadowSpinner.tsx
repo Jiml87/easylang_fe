@@ -1,4 +1,4 @@
-import { FC, ReactNode } from 'react';
+import type { FC, ReactNode } from 'react';
 import { twMerge } from 'tailwind-merge';
 
 import './ShadowSpinner.css';

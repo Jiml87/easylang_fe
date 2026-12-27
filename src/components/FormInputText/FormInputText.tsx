@@ -1,5 +1,5 @@
-import { FC, ReactElement } from 'react';
-import { FieldRenderProps } from 'react-final-form';
+import type { FC, ReactElement } from 'react';
+import type { FieldRenderProps } from 'react-final-form';
 import { InputText } from 'primereact/inputtext';
 
 type FormInputTextProps = FieldRenderProps<string, HTMLElement> & {

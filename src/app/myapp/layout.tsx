@@ -1,4 +1,4 @@
-import { ReactNode } from 'react';
+import type { ReactNode } from 'react';
 
 import { InitAuthInfo } from '@/features/InitAuthInfo/InitAuthInfo';
 import { getAuthInfo } from '../actions';

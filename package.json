@@ -12,7 +12,10 @@
     "start": "next start",
     "format": "biome format --write .",
     "format:check": "biome ci .",
+    "lint": "biome lint --write .",
+    "lint:check": "biome ci .",
     "typecheck": "tsc --noEmit",
+    "check": "yarn lint:check && next typegen && yarn typecheck",
     "agents:generate": "node --experimental-strip-types --experimental-transform-types ai/scripts/generate-agents.mts",
     "prepare": "husky"
   },

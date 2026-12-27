@@ -9,7 +9,7 @@ import {
 } from '@/features/DictionaryPage/dictionarySlice';
 import { WordDetailsPopup } from '@/features/DictionaryPage/components/WordDetailsPopup/WordDetailsPopup';
 import { learningPage } from '@/config/routes';
-import { Word } from '@/types/word';
+import type { Word } from '@/types/word';
 import { WordItem } from '../WordItem/WordItem';
 
 export const LearnTodayTab = () => {

@@ -48,7 +48,7 @@ h5 {
 }
 
 .menu-button {
-  @apply flex w-full items-center px-2 py-2 text-sm text-zinc-500;
+  @apply flex w-full items-center border-0 bg-transparent px-2 py-2 text-left text-sm text-zinc-500;
 
   &.separated {
     @apply rounded-md bg-zinc-300 py-3;

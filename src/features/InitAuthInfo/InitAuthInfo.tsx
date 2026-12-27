@@ -1,7 +1,7 @@
 'use client';
-import { Fragment, FC, ReactNode, useRef } from 'react';
+import { Fragment, type FC, type ReactNode, useRef } from 'react';
 
-import { UserProfile } from '@/types/auth';
+import type { UserProfile } from '@/types/auth';
 import { globalStore } from '@/store/StoreProvider';
 import { userProfileInfo } from '@/features/InitProfilePage/userProfileSlice';
 

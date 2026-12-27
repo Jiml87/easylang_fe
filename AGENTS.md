@@ -11,7 +11,9 @@ Canonical specialized agents and shared AI instructions live in `ai/`. Native Cu
 ```bash
 yarn dev
 yarn format
+yarn lint
 yarn typecheck
+yarn run check
 yarn build
 ```
 

@@ -39,7 +39,7 @@ export default async function RootLayout({
         <meta name="theme-color" content="#FFFFFF" />
         <script
           // WORKAROUND for tailwind
-          // biome-ignore lint/security/noDangerouslySetInnerHtml: <explanation>
+          // biome-ignore lint/security/noDangerouslySetInnerHtml: Tailwind layer order must be injected before stylesheets load
           dangerouslySetInnerHTML={{
             __html: `
               const style = document.createElement('style')

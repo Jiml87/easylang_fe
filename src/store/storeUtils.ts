@@ -1,8 +1,8 @@
-import { AxiosError } from 'axios';
+import type { AxiosError } from 'axios';
 
-import { KnownError } from '@/api/axiosInstance';
+import type { KnownError } from '@/api/axiosInstance';
 import { addErrorMessage } from '@/features/MessagesBar/messagesBarSlice';
-import { AppDispatch } from '@/store/store';
+import type { AppDispatch } from '@/store/store';
 
 export const catchErrorInAsyncAction = async (
   rejectWithValue: any,

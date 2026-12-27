@@ -5,11 +5,11 @@ import {
 } from '@reduxjs/toolkit';
 
 import axios from '@/api/axiosInstance';
-import { RootState } from '@/store/store';
+import type { RootState } from '@/store/store';
 import { catchErrorInAsyncAction } from '@/store/storeUtils';
-import { CreateAsyncThunkOptions } from '@/store/store';
-import { AvailableLangs, UserTargetLang } from '@/types/langs';
-import { UserProfile } from '@/types/auth';
+import type { CreateAsyncThunkOptions } from '@/store/store';
+import type { AvailableLangs, UserTargetLang } from '@/types/langs';
+import type { UserProfile } from '@/types/auth';
 import { rootPage } from '@/config/routes';
 
 export type ProfileBody = {

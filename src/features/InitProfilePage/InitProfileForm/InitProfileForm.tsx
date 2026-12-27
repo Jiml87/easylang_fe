@@ -12,7 +12,7 @@ import {
   minLen,
   maxLen,
 } from '@/utils/validators';
-import { AvailableLangs } from '@/types/langs';
+import type { AvailableLangs } from '@/types/langs';
 import {
   AVAILABLE_NATIVE_LANGS_OPTIONS,
   AVAILABLE_LEARNING_LANGS_OPTIONS,
@@ -22,7 +22,7 @@ import {
   selectUserProfile,
   initProfileRequest,
 } from '@/features/InitProfilePage/userProfileSlice';
-import { UserProfile } from '@/types/auth';
+import type { UserProfile } from '@/types/auth';
 
 interface InitialValues {
   firstName: string;

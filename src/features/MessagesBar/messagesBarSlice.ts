@@ -1,7 +1,7 @@
-import { createSlice, PayloadAction } from '@reduxjs/toolkit';
-import { MessagesMessage } from 'primereact/messages';
+import { createSlice, type PayloadAction } from '@reduxjs/toolkit';
+import type { MessagesMessage } from 'primereact/messages';
 
-import { RootState } from '@/store/store';
+import type { RootState } from '@/store/store';
 
 interface InitialState {
   messages: MessagesMessage[];

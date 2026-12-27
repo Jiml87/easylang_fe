@@ -3,7 +3,7 @@ import { redirect } from 'next/navigation';
 import { headers } from 'next/headers';
 
 import fetchAuthInfo from '@/api/authInfo';
-import { UserProfile } from '@/types/auth';
+import type { UserProfile } from '@/types/auth';
 import { initProfilePage, addNewPhrasePage, loginPage } from '@/config/routes';
 
 export async function getAuthInfo(): Promise<UserProfile | null> {

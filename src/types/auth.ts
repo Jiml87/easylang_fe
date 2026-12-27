@@ -1,4 +1,4 @@
-import { AvailableLangs, UserTargetLang } from './langs';
+import type { AvailableLangs, UserTargetLang } from './langs';
 
 export type UserRoleType = 'admin' | 'editor' | 'teacher' | 'student';
 

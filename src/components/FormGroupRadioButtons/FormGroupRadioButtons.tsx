@@ -1,4 +1,4 @@
-import { ReactElement } from 'react';
+import type { ReactElement } from 'react';
 import { Field, useField } from 'react-final-form';
 
 import FormRadioButton from '../FormRadioButton/FormRadioButton';
@@ -25,11 +25,11 @@ export default function FormGroupRadioButtons({
   const { meta } = useField(name);
 
   return (
-    <div className="mt-2">
-      <label className="text-sm text-gray-500">
+    <fieldset className="mt-2 border-0 p-0">
+      <legend className="text-sm text-gray-500">
         {label}
         {subLabel}
-      </label>
+      </legend>
       <div className="flex flex-wrap gap-4">
         {options.map((option) => (
           <Field
@@ -47,6 +47,6 @@ export default function FormGroupRadioButtons({
       <div className="min-h-5 text-sm text-red-600">
         {meta.submitFailed && meta.invalid && meta.error}
       </div>
-    </div>
+    </fieldset>
   );
 }

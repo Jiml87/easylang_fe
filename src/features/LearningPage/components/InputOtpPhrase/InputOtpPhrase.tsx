@@ -1,6 +1,7 @@
 import { InputOtp } from 'primereact/inputotp';
+import { twMerge } from 'tailwind-merge';
 import { CustomInput } from '../CustomInput/CustomInput';
-import { Dispatch, SetStateAction, useRef } from 'react';
+import { type Dispatch, type SetStateAction, useRef } from 'react';
 
 interface InputOtpPhraseProps {
   splitText: { text: string; key: string }[];
@@ -12,7 +13,7 @@ export const InputOtpPhrase = ({
   setTokens,
   tokens,
 }: InputOtpPhraseProps) => {
-  const inputRefs = useRef<Array<HTMLDivElement | null>>([]);
+  const inputRefs = useRef<Array<HTMLFieldSetElement | null>>([]);
   const previousTokensRef = useRef<Record<number, string>>({});
 
   const handleChange = (index: number, value: string) => {
@@ -94,8 +95,11 @@ export const InputOtpPhrase = ({
   return (
     <div className="answer-wrapper">
       {splitText.map((item, index) => (
-        <div
-          className={!!splitText.length ? 'mb-5 mr-8' : ''}
+        <fieldset
+          className={twMerge(
+            'm-0 border-0 p-0',
+            !!splitText.length && 'mb-5 mr-8',
+          )}
           key={item.key}
           ref={(el) => {
             inputRefs.current[index] = el;
@@ -120,7 +124,7 @@ export const InputOtpPhrase = ({
             )}
             style={{ gap: 6 }}
           />
-        </div>
+        </fieldset>
       ))}
     </div>
   );

@@ -1,4 +1,4 @@
-import { FC, RefObject, useRef } from 'react';
+import { type FC, type RefObject, useRef } from 'react';
 import Link from 'next/link';
 import { twMerge } from 'tailwind-merge';
 import { useClickOutside } from 'primereact/hooks';

@@ -1,8 +1,8 @@
-import { FC, useState, useEffect } from 'react';
+import { type FC, useState, useEffect } from 'react';
 import { Button } from 'primereact/button';
 import { Dialog } from 'primereact/dialog';
 
-import { LearningWordForToday } from '@/types/word';
+import type { LearningWordForToday } from '@/types/word';
 import {
   TargetWordSentences,
   TargetWordAntonymSynonyms,
@@ -99,7 +99,7 @@ export const HelpersList: FC<HelpersListProps> = ({ data }) => {
         <div className="flex">
           {helpers?.map((item, index) => (
             <Button
-              key={index}
+              key={item.content}
               label={`${index + 1}`}
               disabled={!item.available}
               onClick={() => onShowHelper(item, index)}

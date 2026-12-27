@@ -1,10 +1,10 @@
 'use client';
 
-import { Dropdown, DropdownProps } from 'primereact/dropdown';
+import { Dropdown, type DropdownProps } from 'primereact/dropdown';
 
 import { useAppSelector } from '@/store/hooks';
 import { selectUserLangs } from '@/features/InitProfilePage/userProfileSlice';
-import { UserTargetLang } from '@/types/langs';
+import type { UserTargetLang } from '@/types/langs';
 import { LANG_BY_CODE } from '@/constants/langs';
 
 interface SelectCurrentLanguageProps {

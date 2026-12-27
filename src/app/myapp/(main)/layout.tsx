@@ -1,5 +1,5 @@
 'use client';
-import { ReactNode, useEffect } from 'react';
+import { type ReactNode, useEffect } from 'react';
 import NavigationLayout from '@/components/NavigationLayout/NavigationLayout';
 import {
   getLearningWordsForToday,

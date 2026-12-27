@@ -1,4 +1,4 @@
-import { AvailableLangs } from './langs';
+import type { AvailableLangs } from './langs';
 
 export type WordLearningDay = 0 | 1 | 3 | 7 | 30;
 

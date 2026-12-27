@@ -1,4 +1,4 @@
-import { FC, useEffect, useState } from 'react';
+import { type FC, useEffect, useState } from 'react';
 
 const SITE_URL = 'https://mywords.pro';
 const SITE_TITLE = 'My Words';
@@ -56,13 +56,13 @@ export const ShareSiteButton: FC<ShareSiteButtonProps> = ({ onShared }) => {
   };
 
   return (
-    <div
+    <button
+      type="button"
       className="menu-button separated mb-2"
-      role="button"
       onClick={handleShare}
     >
       <i className="pi pi-share-alt mr-2" />
       <span>Share</span>
-    </div>
+    </button>
   );
 };

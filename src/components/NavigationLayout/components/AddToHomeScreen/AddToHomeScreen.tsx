@@ -56,9 +56,9 @@ export const AddToHomeScreen = () => {
 
   return (
     <div>
-      <div
+      <button
+        type="button"
         className="menu-button separated mb-2"
-        role="button"
         onClick={handleAddToHomeScreenClick}
       >
         <i className="pi pi-thumbtack mr-2"></i>
@@ -66,7 +66,7 @@ export const AddToHomeScreen = () => {
           Add&nbsp;
           <span className="text-gray-700">My Words</span>&nbsp; to Home Screen
         </span>
-      </div>
+      </button>
     </div>
   );
 };

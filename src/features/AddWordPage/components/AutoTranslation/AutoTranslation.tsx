@@ -45,7 +45,7 @@ const AutoTranslation = memo(function Transl({
 
   useEffect(() => {
     debouncedChangeHandler(targetText);
-  }, [targetText]);
+  }, [targetText, debouncedChangeHandler]);
 
   return null;
 });

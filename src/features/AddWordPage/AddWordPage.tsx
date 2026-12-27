@@ -48,7 +48,7 @@ const AddWordForm = () => {
         setLoading={setTranslationLoading}
       />
     ),
-    [setTranslationLoading],
+    [],
   );
 
   const isLoading = newPhraseState.status === 'loading';

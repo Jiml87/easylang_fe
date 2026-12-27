@@ -1,6 +1,6 @@
-import { FC, useMemo } from 'react';
+import { type FC, useMemo } from 'react';
 
-import { LearningWordForToday } from '@/types/word';
+import type { LearningWordForToday } from '@/types/word';
 import { useAppSelector } from '@/store/hooks';
 import { selectLearningWordsForToday } from '@/features/DictionaryPage/dictionarySlice';
 import { shuffleArray } from '@/utils/shuffleArray';
@@ -13,7 +13,7 @@ export const TargetWordSentences: FC<HelperComponentProps> = ({ data }) => {
   return (
     <ul>
       {data.sentencesWithHiddenTarget?.map((text, index) => (
-        <li key={index} className="mb-2 py-1">
+        <li key={text} className="mb-2 py-1">
           {index + 1}. {text}
         </li>
       ))}
@@ -45,7 +45,7 @@ export const TargetWordAntonymSynonyms: FC<HelperComponentProps> = ({
           </h3>
           <ul>
             {synonyms.map((item, index) => (
-              <li key={index} className="pb-2 text-sm">
+              <li key={item.text} className="pb-2 text-sm">
                 {index + 1}. {item.text.toLocaleUpperCase()}
               </li>
             ))}
@@ -74,7 +74,7 @@ export const WordListToLearnToday: FC<HelperComponentProps> = () => {
   return (
     <ul>
       {wordList.map((item, index) => (
-        <li key={index}>
+        <li key={item}>
           {index + 1}. {item}
         </li>
       ))}

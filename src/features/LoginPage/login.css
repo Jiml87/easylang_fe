@@ -1,6 +1,8 @@
 .socialBtn {
   user-select: none;
   color: #ffffff;
+  border: 0;
+  cursor: pointer;
 }
 
 .facebookBtn {

@@ -1,7 +1,10 @@
 'use client';
-import { FC, useCallback } from 'react';
-import { RadioButton, RadioButtonChangeEvent } from 'primereact/radiobutton';
-import { FieldRenderProps } from 'react-final-form';
+import { type FC, useCallback } from 'react';
+import {
+  RadioButton,
+  type RadioButtonChangeEvent,
+} from 'primereact/radiobutton';
+import type { FieldRenderProps } from 'react-final-form';
 import { twMerge } from 'tailwind-merge';
 
 interface FormRadioButtonProps extends FieldRenderProps<string, HTMLElement> {

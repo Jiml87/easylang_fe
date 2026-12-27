@@ -1,4 +1,4 @@
-import axios, { AxiosInstance, AxiosHeaders } from 'axios';
+import axios, { type AxiosInstance, type AxiosHeaders } from 'axios';
 
 const instance: AxiosInstance = axios.create({
   baseURL: '/api',

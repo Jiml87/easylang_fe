@@ -63,26 +63,21 @@ export const ChatHistoryList = ({
             return (
               <div
                 key={thread.id}
-                role="button"
-                tabIndex={0}
-                onClick={() => onSelectThread(thread.id)}
-                onKeyDown={(event) => {
-                  if (event.key === 'Enter' || event.key === ' ') {
-                    event.preventDefault();
-                    onSelectThread(thread.id);
-                  }
-                }}
                 className={twMerge(
-                  'group flex cursor-pointer items-center justify-between gap-1 rounded-xl px-3 py-2 text-left text-sm transition-colors',
+                  'group flex items-center justify-between gap-1 rounded-xl pr-3 text-left text-sm transition-colors',
                   isActive
                     ? 'bg-[#087f38]/12 font-medium text-[#087f38]'
                     : 'text-slate-700 hover:bg-slate-100',
                   isDeleting && 'pointer-events-none opacity-50',
                 )}
               >
-                <span className="min-w-0 grow truncate">
+                <button
+                  type="button"
+                  onClick={() => onSelectThread(thread.id)}
+                  className="min-w-0 grow truncate bg-transparent px-3 py-2 text-left font-[inherit] text-inherit"
+                >
                   {thread.title || 'Untitled chat'}
-                </span>
+                </button>
                 <button
                   type="button"
                   aria-label="Delete chat"
@@ -126,10 +121,12 @@ export const MobileChatDrawer = ({
       )}
       aria-hidden={!opened}
     >
-      <div
+      <button
+        type="button"
+        aria-label="Close chat history"
         onClick={onClose}
         className={twMerge(
-          'absolute inset-0 bg-black/40 transition-opacity duration-200',
+          'absolute inset-0 border-0 bg-black/40 p-0 transition-opacity duration-200',
           opened ? 'opacity-100' : 'opacity-0',
         )}
       />

@@ -31,7 +31,7 @@
 
 Run, in order when applicable:
 
-1. `yarn format:check` (or `yarn format` only if an approved update requires rewriting formatted files and the user asked to apply fixes)
+1. `yarn lint:check` (or `yarn format` only if an approved update requires rewriting formatted files and the user asked to apply fixes)
 2. `yarn typecheck`
 3. `yarn build`
 
