@@ -41,6 +41,14 @@ Hidden (no changelog entry; do not open a release alone):
 - `test` — tests only
 - `build` — build system
 
+## Verification
+
+Before opening or updating a PR, run `yarn run check` (lint, format, and typecheck). Fix the errors your change introduced and report the result in the PR description.
+
+If an error existed before your change, report it and leave unrelated code unchanged.
+
+UI changes also need the browser pass described in Code style.
+
 ## Product constraints
 
 - Add Word (`/myapp/add-word`) must stay fast. Do not add blocking work, large client bundles, or extra round-trips on that page.
@@ -72,3 +80,7 @@ Hidden (no changelog entry; do not open a release alone):
 - Do not add comments to code.
 - Biome: single quotes, semicolons, trailing commas, 2-space indent.
 - After UI changes, exercise the flow in the browser (desktop and a mobile viewport). A screenshot is not enough.
+
+## Cursor Cloud specific instructions
+
+If `node_modules` is missing or `yarn.lock` has changed, run `yarn install --frozen-lockfile` before running checks.

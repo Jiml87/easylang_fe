@@ -1,0 +1,17 @@
+name: code-reviewer
+description: "Read-only code reviewer for this Next.js PWA (frontend). Use only when explicitly requested. Pass the original task text and the backend contract when available; returns APPROVE or CHANGES_REQUESTED with findings."
+stack: frontend
+sources:
+  - agent.md
+  - frontend.md
+instructions:
+  - code-review.md
+environments:
+  cursor:
+    enabled: true
+    model: inherit
+    readonly: true
+  claude:
+    enabled: true
+  codex:
+    enabled: true

@@ -33,6 +33,7 @@ Root `AGENTS.md` remains the product/development handbook for everyday coding ag
 
 | Agent | Purpose |
 | --- | --- |
+| `code-reviewer` | Read-only review of the current change against the original task. Invoked on explicit request |
 | `dependency-updater-fe` | Analyze (default) or apply Yarn dependency updates (frontend) |
 
 ## Current rules
@@ -65,6 +66,8 @@ environments:
   codex:
     enabled: true
 ```
+
+Add `readonly: true` under `cursor` for an agent that must not edit files.
 
 5. Run `yarn agents:generate`.
 6. Verify outputs in `.cursor/agents/`, `.claude/agents/`, and `.codex/agents/`.

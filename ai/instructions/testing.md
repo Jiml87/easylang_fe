@@ -1,12 +1,15 @@
 # Testing and validation
 
+## Full check
+
+`yarn run check` is the full check for this repo: Biome lint and format, Next.js type generation, and typecheck. UI changes also need a browser pass on desktop and a phone viewport.
+
 ## When validating dependency changes
 
 Run the repo's standard checks after any applied update:
 
 ```bash
-yarn lint:check
-yarn typecheck
+yarn run check
 yarn build
 ```
 

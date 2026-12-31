@@ -46,4 +46,4 @@ Ordered checklist. Each item has an id, the files it touches, and a done check. 
 - T3 — Submit state in `src/features/AddWordPage/`. Done when save still uses one request and shows success or error through the messages bar.
 ```
 
-Run `yarn typecheck` when types change. The last task is a browser pass of the flow on desktop and a phone viewport: click, type, submit, and the empty and error states. A screenshot is not the done check.
+Run `yarn typecheck` when types change. Run `yarn run check` before the last task. The last task is a browser pass of the flow on desktop and a phone viewport: click, type, submit, and the empty and error states. A screenshot is not the done check.
